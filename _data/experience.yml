@@ -28,6 +28,14 @@ work:
     highlights:
       - Assisted in reinforcement learning for concurrent macro placement project.
       - Researched in DeepONet-based operator learning framework for warpage prediction in advanced packaging designs.
+      
+  - role: Research Intern, AI for EDA Group
+    org: IBM Research
+    location: San Jose, CA
+    logo: IBM.png
+    date: Jun 2024 – Sep 2024
+    highlights:
+      - Researched in agentic LLM framework for RTL code optimization.
 
   - role: Undergraduate Research Assistant, Applied Logic and Computation Lab
     org: National Taiwan University
@@ -36,14 +44,6 @@ work:
     date: Sep 2022 – Jun 2024
     highlights:
       - Researched in qubit mapping for trapped-ion processors.
-
-  - role: Research Intern, AI for EDA Group
-    org: IBM Research
-    location: San Jose, CA
-    logo: IBM.png
-    date: Jun 2024 – Sep 2024
-    highlights:
-      - Researched in agentic LLM framework for RTL code optimization.
 
   - role: Hardware Product Sprint
     org: Google
