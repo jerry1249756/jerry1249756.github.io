@@ -150,8 +150,8 @@ h2, h3, .brand {
 .pub-title { font-weight: 500; font-size: 20px; }
 .pub-title a { color: var(--ink); }
 .pub-title a:hover { color: var(--link); }
-.pub-authors { font-size: 17px; color: var(--muted); margin-top: 4px; }
-.pub-venue { font-size: 17px; font-style: italic; color: var(--muted); }
+.pub-authors { font-size: 14px; color: var(--muted); margin-top: 4px; }
+.pub-venue { font-size: 14px; font-style: italic; color: var(--muted); }
 .pub-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 .pub-link {
   display: inline-flex;
