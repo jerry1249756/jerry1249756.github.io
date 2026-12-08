@@ -18,7 +18,7 @@ body {
   background: var(--bg);
   color: var(--ink);
   font-family: "Lora", Georgia, serif;
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.6;
 }
 
@@ -99,7 +99,7 @@ h2, h3, .brand {
   border: 1px solid var(--clay);
   border-radius: 999px;
   color: var(--ink);
-  font-size: 17px;
+  font-size: 16px;
   transition: background 0.2s, color 0.2s;
 }
 .btn i { color: var(--link); }
@@ -119,7 +119,7 @@ h2, h3, .brand {
 /* Education & experience entries */
 .entry { margin-bottom: 16px; }
 .entry-title { font-weight: 500; font-size: 20px; }
-.entry-meta { color: var(--muted); font-size: 17px; }
+.entry-meta { color: var(--muted); font-size: 16px; }
 
 .plain-list { list-style: none; padding: 0; margin: 0; }
 .plain-list li { padding: 8px 0; border-bottom: 1px dotted var(--rule); }
@@ -150,8 +150,8 @@ h2, h3, .brand {
 .pub-title { font-weight: 500; font-size: 20px; }
 .pub-title a { color: var(--ink); }
 .pub-title a:hover { color: var(--link); }
-.pub-authors { font-size: 14px; color: var(--muted); margin-top: 4px; }
-.pub-venue { font-size: 14px; font-style: italic; color: var(--muted); }
+.pub-authors { font-size: 16px; color: var(--muted); margin-top: 4px; }
+.pub-venue { font-size: 16px; font-style: italic; color: var(--muted); }
 .pub-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 .pub-link {
   display: inline-flex;
